@@ -754,5 +754,25 @@
     "estimated_cost_usd": 0.0,
     "duration_seconds": 58.71,
     "output_file": "./digest-2026-12-05.md"
+  },
+  {
+    "timestamp": "2026-12-06T15:34:23.665505",
+    "date": "2026-12-06",
+    "dry_run": false,
+    "success": true,
+    "sources_configured": 53,
+    "items_fetched": 3899,
+    "items_kept_after_prefilter": 261,
+    "clusters_formed": 200,
+    "items_in_digest": 18,
+    "feed_problems_count": 2,
+    "telegram_configured": true,
+    "telegram_delivered": true,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "tokens_prompt": 5282,
+    "tokens_completion": 5675,
+    "estimated_cost_usd": 0.0,
+    "duration_seconds": 49.79,
+    "output_file": "./digest-2026-12-06.md"
   }
 ]
